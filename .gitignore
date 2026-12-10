@@ -1,0 +1,27 @@
+# Dataset and generated predictions
+*.csv
+*.parquet
+/results/runs/
+/spark_results/
+**/*_spark_parts/
+# Python / Spark / local runtimes
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.spark_deps/
+runtime/
+*.jar
+*.log
+!/results/reference/run.log
+spark-warehouse/
+metastore_db/
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

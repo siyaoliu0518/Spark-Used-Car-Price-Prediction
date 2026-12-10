@@ -1,0 +1,4 @@
+26/12/09 19:33:52 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+rf {'metrics': {'mae': 814.2418596243018, 'rmse': 1720.7007570572625, 'r2': 0.9495308414642205}, 'fit_seconds': 33.16, 'score_seconds': 2.62}
+gbt {'metrics': {'mae': 896.0432684946205, 'rmse': 1706.6944474955162, 'r2': 0.9503491239763432}, 'fit_seconds': 55.18, 'score_seconds': 2.03}
+finished rf 220.18

@@ -1,0 +1,34 @@
+===== Hadoop Version =====
+Hadoop 3.3.5
+Source code repository https://github.com/apache/hadoop.git -r 706d88266abcee09ed78fbaa0ad5f74d818ab0e9
+Compiled by stevel on 2023-03-15T15:56Z
+Compiled with protoc 3.7.1
+From source with checksum 6bbd9afcf4838a0eb12a5f189e9bd7
+This command was run using /usr/local/hadoop/share/hadoop/common/hadoop-common-3.3.5.jar
+===== Spark Version =====
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 3.4.0
+      /_/
+                        
+Using Scala version 2.12.17, OpenJDK 64-Bit Server VM, 1.8.0_292
+Branch HEAD
+Compiled by user xinrong.meng on 2023-04-07T02:18:01Z
+Revision 87a5442f7ed96b11051d8a9333476d080054e5a0
+Url https://github.com/apache/spark
+Type --help for more information.
+===== Python Version =====
+Python 3.10.14
+===== Java Version =====
+openjdk version "1.8.0_292"
+OpenJDK Runtime Environment (build 1.8.0_292-8u292-b10-0ubuntu1~16.04.1-b10)
+OpenJDK 64-Bit Server VM (build 25.292-b10, mixed mode)
+===== HDFS Configuration =====
+hdfs://localhost:9000
+===== HDFS Data Files =====
+Found 3 items
+-rw-r--r--   1 hadoop supergroup     17.1 M 2026-12-09 16:26 /user/hadoop/used_car/data/used_car_testA_20200313.csv
+-rw-r--r--   1 hadoop supergroup     17.1 M 2026-12-09 16:26 /user/hadoop/used_car/data/used_car_testB_20200421.csv
+-rw-r--r--   1 hadoop supergroup     51.8 M 2026-12-09 16:26 /user/hadoop/used_car/data/used_car_train_20200313.csv

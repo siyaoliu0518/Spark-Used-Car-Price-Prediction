@@ -1,0 +1,4 @@
+Found 3 items
+-rw-r--r--   1 hadoop supergroup     17.1 M 2026-12-09 16:26 /user/hadoop/used_car/data/used_car_testA_20200313.csv
+-rw-r--r--   1 hadoop supergroup     17.1 M 2026-12-09 16:26 /user/hadoop/used_car/data/used_car_testB_20200421.csv
+-rw-r--r--   1 hadoop supergroup     51.8 M 2026-12-09 16:26 /user/hadoop/used_car/data/used_car_train_20200313.csv

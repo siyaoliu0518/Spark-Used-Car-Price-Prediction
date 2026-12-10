@@ -1,0 +1,84 @@
+{
+  "engine": "Apache Spark MLlib",
+  "spark_version": "3.4.0",
+  "java_home": "/usr/lib/jvm/java-8-openjdk-amd64",
+  "python": "3.10.14",
+  "master": "local[2]",
+  "default_parallelism": 2,
+  "data_uri": "hdfs://localhost:9000/user/hadoop/used_car/data",
+  "split": {
+    "train": 120215,
+    "validation": 29785,
+    "testA": 50000,
+    "testB": 50000
+  },
+  "feature_count": 33,
+  "features": [
+    "name",
+    "model",
+    "brand",
+    "bodyType",
+    "fuelType",
+    "gearbox",
+    "power",
+    "kilometer",
+    "notRepairedDamage",
+    "regionCode",
+    "seller",
+    "offerType",
+    "v_0",
+    "v_1",
+    "v_2",
+    "v_3",
+    "v_4",
+    "v_5",
+    "v_6",
+    "v_7",
+    "v_8",
+    "v_9",
+    "v_10",
+    "v_11",
+    "v_12",
+    "v_13",
+    "v_14",
+    "reg_year",
+    "reg_month",
+    "created_month",
+    "vehicle_age_months",
+    "power_log1p",
+    "kilometer_per_year"
+  ],
+  "models": {
+    "median_baseline": {
+      "metrics": {
+        "mae": 4545.363102232667,
+        "rmse": 8136.56765050476,
+        "r2": -0.12849033439609658
+      },
+      "fit_seconds": 0.0
+    },
+    "rf": {
+      "metrics": {
+        "mae": 814.2418596243018,
+        "rmse": 1720.7007570572625,
+        "r2": 0.9495308414642205
+      },
+      "fit_seconds": 33.16,
+      "score_seconds": 2.62,
+      "full_data_fit_seconds": 50.11
+    },
+    "gbt": {
+      "metrics": {
+        "mae": 896.0432684946205,
+        "rmse": 1706.6944474955162,
+        "r2": 0.9503491239763432
+      },
+      "fit_seconds": 55.18,
+      "score_seconds": 2.03
+    }
+  },
+  "selected_model": "rf",
+  "total_seconds": 220.18,
+  "benchmark_only": false,
+  "note": "local[n] is a single-machine multithreaded Spark runtime, not a multi-node cluster."
+}
